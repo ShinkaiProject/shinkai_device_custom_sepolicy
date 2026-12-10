@@ -1,2 +1,5 @@
 ax_sandbox                                u:object_r:ax_sandbox_service:s0
 app_lock                                  u:object_r:app_lock_service:s0
+
+# TrickyStore certificate post-processor
+trickystore_cert_processor.service        u:object_r:trickystore_cert_processor_service:s0
