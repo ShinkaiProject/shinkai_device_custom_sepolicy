@@ -1,3 +1,5 @@
+add_service(system_server, ax_sandbox_service);
+
 # Let system server set vbmeta prop
 set_prop(system_server, bootloader_prop)
 
